@@ -32,17 +32,17 @@ As a Splunk Consultant you would like to excel at your customers, stop wasting t
   
 # Q&A
 1. Question: Does CCA for Splunk cover Universal Forwarder management?
-1. Answer: 
+Answer: 
 
 2. Question: Can I contribute to the cca_for_splunk github project?
-2. Answer:
+Answer:
 
 3. Question: Can I opt-out from CCA for Splunk after initialized?
-3. Answer:
+Answer:
 
 4. Question: How do I report a bug?
-4. Answer:
+Answer:
 
 5. Question: Can I submit feature requests? 
-5. Answer:
+Answer:
 
