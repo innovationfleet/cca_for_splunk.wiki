@@ -1,7 +1,7 @@
-# 1. Question: Does CCA for Splunk cover Universal Forwarder management?  
+### 1. Question: Does CCA for Splunk cover Universal Forwarder management?  
 Answer: 
   
-# 2. Question: Can I contribute to the cca_for_splunk github project?  
+## 2. Question: Can I contribute to the cca_for_splunk github project?  
 Answer:
   
 # 3. Question: Can I opt-out from CCA for Splunk after initialized?  
