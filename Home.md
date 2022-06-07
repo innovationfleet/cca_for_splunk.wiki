@@ -22,7 +22,7 @@ As a Splunk App Developer you would like to focus on building content and not fo
 As a Splunk Service Owner you have the responsibility to provide a Splunk infrastructure that will serve the needs of your business. It can make a big difference having a Splunk Infrastructures fully automated compared with one that is managed manually by many resources. Many service owners find themselves fighting with long queues for data onboarding requests, old Splunk versions or issues scaling the platform. Put this framework in the hands of your Splunk Admins and see how you can solve those bottlenecks. 
 
 ## Splunk Consultants
-As a Splunk Consultant you would like to excel at your customers, stop waisting time on manual tasks. Go for a fully automated Splunk platform from the start. Serve more customers, focus your time and effort increasing data quality, analytics and provide real business value. 
+As a Splunk Consultant you would like to excel at your customers, stop wasting time on manual tasks. Go for a fully automated Splunk platform from the start. Serve more customers, focus your time and effort increasing data quality, analytics and provide real business value. 
 
 # Setup
 
@@ -30,4 +30,19 @@ As a Splunk Consultant you would like to excel at your customers, stop waisting 
 
 # Data Onboarding
   
+# Q&A
+1. Question: Does CCA for Splunk cover Universal Forwarder management?
+1. Answer: 
+
+2. Question: Can I contribute to the cca_for_splunk github project?
+2. Answer:
+
+3. Question: Can I opt-out from CCA for Splunk after initialized?
+3. Answer:
+
+4. Question: How do I report a bug?
+4. Answer:
+
+5. Question: Can I submit feature requests? 
+5. Answer:
 
