@@ -1,10 +1,10 @@
-cca_for_splunk - CCA (Continuous Configuration Automation) framework for Splunk, a well organised set of Ansible playbooks and roles that covers the whole life cycle of your Splunk journey. Find the power in managing your environment with ease, giving you full control over all Splunk configuration settings, upgrades and app deployment.
+cca_for_splunk - CCA (Continuous Configuration Automation) framework for Splunk, a well organized set of Ansible playbooks and roles that covers the whole life cycle of your Splunk journey. Find the power in managing your environment with ease, giving you full control over all Splunk configuration settings, upgrades and app deployment.
 
-If you already have or are planning to implement any of the [Splunks Validated Architectures](https://www.splunk.com/pdfs/technical-briefs/splunk-validated-architectures.pdf), which we strongly recommend that read up on, we are covering the required configuration for it. 
+If you already have or are planning to implement any of the [Splunks Validated Architectures](https://www.splunk.com/pdfs/technical-briefs/splunk-validated-architectures.pdf), which we strongly recommend that you read up on, we are covering the required configuration for it out-of-the-box as baselines which can be used as a starting point for custom architectures as well. 
 
-Regardless if you have a Single Splunk instance with just with GB's of data or running several dedicated multiste Splunk Index and Search Head Clusters, each handling 10's of TB of data, we scale with you. 
+Regardless if you have a Single Splunk instance with just with GB's of data or running several dedicated multisite Splunk Index and Search Head Clusters, each handling 10's of TB of data, we scale with you. 
 
-Finding your self with requirements to handle multiple environments e.g. development, production, emea, apac or americas. You will find no limit in our framework, create as many as you like, each of them will keep your Ansible inventory and settings separated in structured way. A split architecture of this automation framework stores all custom settings outside the cca_for_splunk repo. It will make it possible for you to track your own settings and apps in private repos.
+Finding yourself with requirements to handle multiple environments e.g. development, production, emea, apac or americas? You will find there are no limit in our framework, create as many as you like, each of them will keep your Ansible inventory and settings separated in structured way. A split architecture of this automation framework stores all custom settings outside the cca_for_splunk repo. It will make it possible for you to track your own settings and apps in private repos.
 
 # Introduction
 Different user roles has different needs, see how you can benefit from using our CCA for Splunk Automation framework.
@@ -30,19 +30,3 @@ As a Splunk Consultant you would like to excel at your customers, stop wasting t
 
 # Data Onboarding
   
-# Q&A
-1. Question: Does CCA for Splunk cover Universal Forwarder management?
-Answer: 
-
-2. Question: Can I contribute to the cca_for_splunk github project?
-Answer:
-
-3. Question: Can I opt-out from CCA for Splunk after initialized?
-Answer:
-
-4. Question: How do I report a bug?
-Answer:
-
-5. Question: Can I submit feature requests? 
-Answer:
-
