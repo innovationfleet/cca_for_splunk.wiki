@@ -8,8 +8,6 @@ Regardless if you have a single Splunk instance with just a couple of GB's of da
 
 Finding yourself with requirements to handle multiple environments e.g. development, production, emea, apac or americas? You will find there are no limit in the framework - create as many as you like, each of them will keep your Ansible inventory and settings separated in structured way. A split architecture of this automation framework stores all custom settings outside the cca_for_splunk repo. It will make it possible for you to track your own settings and apps in private repos.  
 
-## Features overview
-
 
 # Why CCA for Splunk?
 Different user roles has different needs, see how you can benefit from using our CCA for Splunk Automation framework.  
@@ -28,13 +26,26 @@ As a Splunk Service Owner you have the responsibility to provide a Splunk infras
 ## Splunk Consultants
 As a Splunk Consultant you would like to excel at your customers, stop wasting time on manual tasks. Go for a fully automated Splunk platform from the start. Serve more customers, focus your time and effort increasing data quality, analytics and provide real business value. 
 
+# Features overview
+
+## Infrastructure Management
+* Splunk Upgrade
+* 
+
+
+
 # Requirements
 In order to run CCA for Splunk for the initial version
+* Splunk version 8.X
+* Ansible version 
+*
+
 
 # Setup
+## Installation Wizard
+## Manual Installation
 
 
-# Infrastructure Management
 
-# Data Onboarding
+
   
