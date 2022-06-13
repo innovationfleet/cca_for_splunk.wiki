@@ -32,7 +32,7 @@ The CCA for Splunk framework comes with an extensive set of Ansible playbooks an
 * **Splunk Data Onboarding** - control all sorts of data onboarding, from deployer configuration to HTTP Event Token management to add-ons like DB Connect fully configurated after deploy.
 * **Centralized App repository** - version controlled to handle the right app version for the right Splunk version, enable multi stage environment test and deploy schemes and easy knowledge bundle distribution. 
 * **Centralized Configuration repository** - create and work towards an abstraction of the configuration of your Splunk environments. This enables modern software development approach to 
-* **Extension support **- extend CCA with new capabilities to cover niche or custom use cases further CCA for Splunk features set.
+* **Extension support**- extend CCA with new capabilities to cover niche or custom use cases further CCA for Splunk features set.
 
 
 # Requirements
