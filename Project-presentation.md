@@ -37,11 +37,11 @@ The CCA for Splunk framework comes with an extensive set of Ansible playbooks an
 
 # Requirements
 CCA for Splunk have pre-requirements in terms of Splunk version, OS version, Ansible version and certain supporting technologies.
-For a full set of requirements, see [README.MD](https://github.com/innovationfleet/cca_for_splunk/blob/main/README.md)  
+For a full set of requirements, see [README.md](https://github.com/innovationfleet/cca_for_splunk/blob/main/README.md)  
 
 
 # Setup
-To setup CCA for Splunk, we have developed an Automation Readiness playbook that calculates a score of how well prepared the environment is to initiate CCA for Splunk in. This also provide a step-by-step installation schedule. For more information, see [automation_readiness.MD](https://github.com/innovationfleet/cca_for_splunk/blob/main/automation_readiness.MD)  
+To setup CCA for Splunk, we have developed an Automation Readiness playbook that calculates a score of how well prepared the environment is to initiate CCA for Splunk in. This also provide a step-by-step installation schedule. For more information, see [automation_readiness.md](https://github.com/innovationfleet/cca_for_splunk/blob/main/automation_readiness.md)  
 
 
 
