@@ -1,4 +1,4 @@
-For technical documentation, please refer to [README.MD](https://github.com/innovationfleet/cca_for_splunk/blob/main/README.md)  
+For technical documentation, please refer to [README.md](https://github.com/innovationfleet/cca_for_splunk/blob/main/README.md)  
 # Introduction to CCA for Splunk
 **cca_for_splunk** - CCA (Continuous Configuration Automation) framework for Splunk - is built up by a set of well organized Ansible playbooks and roles that together covers common management tasks to support you throughout the whole lifecycle of your Splunk journey. Find the power in managing your environment with ease, giving you full control over all Splunk configuration settings, upgrades and app deployment!
 
