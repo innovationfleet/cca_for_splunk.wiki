@@ -23,16 +23,16 @@ Every organization that invest in Splunk do so to satisfy different needs with t
 # Features overview
 The CCA for Splunk framework comes with an extensive set of Ansible playbooks and roles that helps administration of Splunk on multiple levels.
 
-* Change verification - with the use of Ansible check-mode, all proposed changes to registration can be verified before actually enforced.
-* Splunk Installation - easy and controlled way to install Splunk with hard security enabled from the start.
-* Splunk Upgrade - plan and perform upgrades methodically, efficiently and predictable with full control.
-* OS Configuration - enable secure and optimized setting for host OS to compliment Splunk best practices.
-* Splunk Certificates - distribute and control for right certificates in the right hosts.
-* Splunk Security Enablement - implement Splunk recommendations and best practices by default.
-* Splunk Data Onboarding - control all sorts of data onboarding, from deployer configuration to HTTP Event Token management to add-ons like DB Connect fully configurated after deploy.
-* Centralized App repository - version controlled to handle the right app version for the right Splunk version, enable multi stage environment test and deploy schemes and easy knowledge bundle distribution. 
-* Centralized Configuration repository - create and work towards an abstraction of the configuration of your Splunk environments. This enables modern software development approach to 
-* Extension support - extend CCA with new capabilities to cover niche or custom use cases further CCA for Splunk features set.
+* **Change verification** - with the use of Ansible check-mode, all proposed changes to registration can be verified before actually enforced.
+* **Splunk Installation** - easy and controlled way to install Splunk with hard security enabled from the start.
+* **Splunk Upgrade** - plan and perform upgrades methodically, efficiently and predictable with full control.
+* **OS Configuration** - enable secure and optimized setting for host OS to compliment Splunk best practices.
+* **Splunk Certificates** - distribute and control for right certificates in the right hosts.
+* **Splunk Security Enablement** - implement Splunk recommendations and best practices by default.
+* **Splunk Data Onboarding** - control all sorts of data onboarding, from deployer configuration to HTTP Event Token management to add-ons like DB Connect fully configurated after deploy.
+* **Centralized App repository** - version controlled to handle the right app version for the right Splunk version, enable multi stage environment test and deploy schemes and easy knowledge bundle distribution. 
+* **Centralized Configuration repository** - create and work towards an abstraction of the configuration of your Splunk environments. This enables modern software development approach to 
+* **Extension support **- extend CCA with new capabilities to cover niche or custom use cases further CCA for Splunk features set.
 
 
 # Requirements
