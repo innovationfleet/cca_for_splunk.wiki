@@ -21,23 +21,27 @@ Every organization that invest in Splunk do so to satisfy different needs with t
 **Splunk Consultants** whole business idea is to help Splunk customers, and the best way to do that is to make the customers succeed. Doing manual administration of tedious tasks is at best dealing with the symptoms of inefficient operations an a short-term strategy. It comes with limited long-term value and carries obvious risks as it´s easily just viewed as a cost - not to mention it is boring. Do yourself and your customers a favor and invest in fully automated Splunk platform from the start. Any Splunk implementation is there to serve a set of business goals and administration of the technology itself serves no real business value - what does is to onboard more users use cases and invest your time and efforts in building solutions that turn data to real business value. 
 
 # Features overview
+The CCA for Splunk framework comes with an extensive set of Ansible playbooks and roles that helps administration of Splunk on multiple levels.
 
-## Infrastructure Management
-* Splunk Upgrade
-* 
-
+* Change verification - with the use of Ansible check-mode, all proposed changes to registration can be verified before actually enforced.
+* Splunk Installation - easy and controlled way to install Splunk with hard security enabled from the start.
+* Splunk Upgrade - plan and perform upgrades methodically, efficiently and predictable with full control.
+* OS Configuration - enable secure and optimized setting for host OS to compliment Splunk best practices.
+* Splunk Certificates - distribute and control for right certificates in the right hosts.
+* Splunk Security Enablement - implement Splunk recommendations and best practices by default.
+* Splunk Data Onboarding - control all sorts of data onboarding, from deployer configuration to HTTP Event Token management to add-ons like DB Connect fully configurated after deploy.
+* Centralized App repository - version controlled to handle the right app version for the right Splunk version, enable multi stage environment test and deploy schemes and easy knowledge bundle distribution. 
+* Centralized Configuration repository - create and work towards an abstraction of the configuration of your Splunk environments. This enables modern software development approach to 
+* Extension support - extend CCA with new capabilities to cover niche or custom use cases further CCA for Splunk features set.
 
 
 # Requirements
-In order to run CCA for Splunk for the initial version
-* Splunk version 8.X
-* Ansible version 
-*
+CCA for Splunk have pre-requirements in terms of Splunk version, OS version, Ansible version and certain supporting technologies.
+For a full set of requirements, see [README.MD](https://github.com/innovationfleet/cca_for_splunk/blob/main/README.md)  
 
 
 # Setup
-## Installation Wizard
-## Manual Installation
+To setup CCA for Splunk, we have developed an Automation Readiness playbook that calculates a score of how well prepared the environment is to initiate CCA for Splunk in. This also provide a step-by-step installation schedule. For more information, see [Automation_Readiness.MD](https://github.com/innovationfleet/cca_for_splunk/blob/main/Automation_Readiness.MD)  
 
 
 
