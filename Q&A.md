@@ -10,8 +10,8 @@ Normally the Splunk operational team has no reach to servers or workstations to 
   
 ### How do I report a bug?  
 **Answer:** Contact us at datatribe (at) se.orangecyberdefense.com
-If you can, provide us with full output of the execution of the automation_readiness_cca_manager.yml
-Take time and write up a good description of the problem, what you think the problem can be and how you can help testing a correction.
+If you can, provide us with full output of the execution of the automation_readiness_cca_manager.yml  
+Take your time and write up a detailed description of the symptom, potential root cause behind the problem if you see any and possible solution for it if possible. Would also help us a lot if you could help testing a correction.
   
 ### Can I submit feature requests?  
 **Answer:** Contact us at datatribe (at) se.orangecyberdefense.com and we will review it and provide feedback to your request.
