@@ -47,7 +47,7 @@ To setup CCA for Splunk, we have developed an Automation Readiness playbook that
 # Contact
 For any technical questions we refer to the [README.md](https://github.com/innovationfleet/cca_for_splunk/blob/main/README.md), subsequent README's linked from it and the well commented code. 
 
-If you find something like a bug in the code, feel free to explore [Issues](https://github.com/innovationfleet/cca_for_splunk/issues) and see if it is already acknowledged. If not feel free to contribute your findings by contact us at datatribe (at) se.orangecyberdefense.com and we will review it and provide feedback to your request.
+If you find something like a bug in the code, feel free to explore [Issues](https://github.com/innovationfleet/cca_for_splunk/issues) and see if it is already acknowledged. Feel free to contribute your findings and any feature requests by contacting us at datatribe (at) se.orangecyberdefense.com and we will review it and provide feedback to your request. 
 
 If you are interested in a commercial contact with the team behind the project, please visit [CCA for Splunk contact page here.](https://www.orangecyberdefense.com/se/cca-for-splunk)
  
