@@ -44,6 +44,10 @@ For a full set of requirements, see [README.md](https://github.com/innovationfle
 To setup CCA for Splunk, we have developed an Automation Readiness playbook that calculates a score of how well prepared the environment is to initiate CCA for Splunk in. This also provide a step-by-step installation schedule. For more information, see [automation_readiness.md](https://github.com/innovationfleet/cca_for_splunk/blob/main/automation_readiness.md)  
 
 
+# Contact
+For any technical questions we refer to the [README.md](https://github.com/innovationfleet/cca_for_splunk/blob/main/README.md), subsequent README's linked from it and the well commented code. If you find something like a bug in the code, feel free to explore [Issues](https://github.com/innovationfleet/cca_for_splunk/issues) and contribute your findings there.  
 
+If you are interested in commercial contact with the team behind the projects, please visit [CCA for Splunk contact page here.](https://www.orangecyberdefense.com/se/cca-for-splunk)
+ 
 
   
